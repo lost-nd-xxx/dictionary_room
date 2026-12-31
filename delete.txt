@@ -1,0 +1,1 @@
+ghost/master/bl_info.png

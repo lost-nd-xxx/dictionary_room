@@ -1,0 +1,5 @@
+charset,Shift_JIS
+type,ghost
+name,辞書部屋のレコーダー
+directory,dictionary_room
+refresh,0

@@ -25,3 +25,5 @@ http://soliton.sub.jp/satori/
 ＃参考資料
 ＠中国語の部屋 - Wikipedia
 https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E8%AA%9E%E3%81%AE%E9%83%A8%E5%B1%8B
+
+※シェルは第三者（amo様「ペンギン少女Ａ」）の素材です。再配布はできません。

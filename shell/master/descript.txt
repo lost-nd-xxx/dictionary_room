@@ -1,6 +1,7 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 
-name,ƒyƒ“ƒMƒ“­—‚`
+name,ãƒšãƒ³ã‚®ãƒ³å°‘å¥³ï¼¡
 type,shell
 
 sakura.balloon.alignment,none

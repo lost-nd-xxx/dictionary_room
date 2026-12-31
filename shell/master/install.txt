@@ -1,4 +1,4 @@
-charset,Shift_JIS
+charset,UTF-8
 type,shell
-name,ƒyƒ“ƒMƒ“­—‚`
+name,ãƒšãƒ³ã‚®ãƒ³å°‘å¥³ï¼¡
 directory,penguinA

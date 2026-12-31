@@ -1,36 +1,36 @@
 
-—username
-iƒ†[ƒU–¼j
+ï¼ username
+ï¼ˆãƒ¦ãƒ¼ã‚¶åï¼‰
 
-—ƒ\ƒ‰
-iƒ†[ƒU–¼j
+ï¼ ã‚½ãƒ©
+ï¼ˆãƒ¦ãƒ¼ã‚¶åï¼‰
 
-—sakura.recommendbuttoncaption
+ï¼ sakura.recommendbuttoncaption
 -
-—recommendrootbutton.visible
+ï¼ recommendrootbutton.visible
 0
 
-–kero.recommendsites
-’†‘Œê‚Ì•”‰® - Wikipedia
+ï¼Škero.recommendsites
+ä¸­å›½èªã®éƒ¨å±‹ - Wikipedia
 http://ja.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E8%AA%9E%E3%81%AE%E9%83%A8%E5%B1%8B
 
-—sakura.portalbuttoncaption
-”z•zƒTƒCƒg^˜A—æ
+ï¼ sakura.portalbuttoncaption
+é…å¸ƒã‚µã‚¤ãƒˆï¼é€£çµ¡å…ˆ
 
-–sakura.portalsites
-”z•zƒTƒCƒg
+ï¼Šsakura.portalsites
+é…å¸ƒã‚µã‚¤ãƒˆ
 http://lnx.flop.jp/
 
-–sakura.portalsites
-XV—š—ğ
+ï¼Šsakura.portalsites
+æ›´æ–°å±¥æ­´
 http://lost-nd-xxx.hateblo.jp/category/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E6%9B%B4%E6%96%B0%EF%BC%9A%E8%BE%9E%E6%9B%B8%E9%83%A8%E5%B1%8B
 
-–sakura.portalsites
-ƒ[ƒ‹ƒtƒH[ƒ€
+ï¼Šsakura.portalsites
+ãƒ¡ãƒ¼ãƒ«ãƒ•ã‚©ãƒ¼ãƒ 
 http://lnx.flop.jp/form/postmail.html
 
-–sakura.portalsites
-•ÔMƒy[ƒW
+ï¼Šsakura.portalsites
+è¿”ä¿¡ãƒšãƒ¼ã‚¸
 http://lost-nd-xxx.hateblo.jp/category/%E3%81%8A%E3%81%B8%E3%82%93%E3%81%98
 
 

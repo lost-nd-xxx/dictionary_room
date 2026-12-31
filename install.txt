@@ -1,5 +1,5 @@
-charset,Shift_JIS
+charset,UTF-8
 type,ghost
-name,辞書部屋のレコーダー
+name,霎樊嶌驛ｨ螻九�ｮ繝ｬ繧ｳ繝ｼ繝繝ｼ
 directory,dictionary_room
 refresh,0

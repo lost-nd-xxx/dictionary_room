@@ -10,4 +10,6 @@ kero.name,空
 seriko.alignmenttodesktop,free
 icon,bird.ico
 shiori,satori.dll
-homeurl,https://lnx.flop.jp/ukgk/ghost/dictionary_room/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/dictionary_room/main/
+metainfo,https://raw.githubusercontent.com/lost-nd-xxx/dictionary_room/main/.ukagaka/
+githubrepo,https://github.com/lost-nd-xxx/dictionary_room
